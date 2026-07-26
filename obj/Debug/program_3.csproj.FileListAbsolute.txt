@@ -1,0 +1,7 @@
+C:\Users\rider\source\repos\program_3\bin\Debug\program_3.exe.config
+C:\Users\rider\source\repos\program_3\bin\Debug\program_3.exe
+C:\Users\rider\source\repos\program_3\bin\Debug\program_3.pdb
+C:\Users\rider\source\repos\program_3\obj\Debug\program_3.csproj.AssemblyReference.cache
+C:\Users\rider\source\repos\program_3\obj\Debug\program_3.csproj.CoreCompileInputs.cache
+C:\Users\rider\source\repos\program_3\obj\Debug\program_3.exe
+C:\Users\rider\source\repos\program_3\obj\Debug\program_3.pdb
